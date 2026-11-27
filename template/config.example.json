@@ -1,0 +1,25 @@
+{
+  "business": {"name": "Horizon Fitness (enseigne fictive)"},
+  "currency": "€",
+  "segments": ["Étudiants", "Familles", "Entreprises"],
+  "closers": ["Closer A", "Closer B"],
+  "outcomes": ["Signé", "Perdu", "R2", "Offre envoyée"],
+  "objections": ["Prix", "Temps", "Doit en parler", "Concurrent", "Pas intéressé"],
+  "require": {"Perdu": ["objection"], "Signé": ["amount"], "R2": ["r2_date"]},
+  "goals": {
+    "cpl": {"target": 15, "direction": "lower"},
+    "qual_pct": {"target": 0.6, "direction": "higher"},
+    "noshow_pct": {"target": 0.2, "direction": "lower"},
+    "close_pct": {"target": 0.3, "direction": "higher"},
+    "revenue": {"target": 30000, "direction": "higher"},
+    "roas": {"target": 3, "direction": "higher"},
+    "cac": {"target": 150, "direction": "lower"}
+  },
+  "projector": {"target_revenue": 20000},
+  "adapters": {
+    "crm": {"type": "json", "path": "../out/crm.json"},
+    "sheet": {"type": "local", "path": "../out/sheet.json"}
+  },
+  "state_path": "../out/state.json",
+  "output": {"xlsx": "../out/dashboard.xlsx"}
+}
